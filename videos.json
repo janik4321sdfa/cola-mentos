@@ -81,5 +81,23 @@
   "poster": "posters/10.jpg?v=1795036365",
   "duration": 40.0,
   "updated": "18. 11. 2026 22:12"
+ },
+ {
+  "id": "S1",
+  "group": "strih",
+  "title": "Sestřih pokusu",
+  "desc": "Teorie vs. praxe: animace s namluveným komentářem, pak naše pokusy ve vaně a v parku. Se zvukem.",
+  "file": "videos/S1.mp4?v=1795692413",
+  "poster": "posters/S1.jpg?v=1795692413",
+  "duration": 176.1
+ },
+ {
+  "id": "S2",
+  "group": "strih",
+  "title": "Sestřih pokusu – hlasitější",
+  "desc": "Stejný sestřih se zesíleným zvukem (pro slabé reproduktory, třeba ve třídě).",
+  "file": "videos/S2.mp4?v=1795692413",
+  "poster": "posters/S2.jpg?v=1795692413",
+  "duration": 176.1
  }
 ]
